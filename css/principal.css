@@ -1,0 +1,2700 @@
+
+/* tipografía */
+@font-face {
+    font-family: 'arimo-regular';
+    src: url('../fonts/arimo-regular.eot');
+    src: url('../fonts/arimo-regular.eot@#iefix') format('embedded-opentype'),
+         url('../fonts/arimo-regular.woff') format('woff'),
+         url('../fonts/arimo-regular.ttf') format('truetype'),
+         url('../fonts/arimo-regular.svg#QuicksandLight') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'banksb20-webfont';
+    src: url('../fonts/banksb20-webfont.eot');
+    src: url('../fonts/banksb20-webfont.eot@#iefix') format('embedded-opentype'),
+         url('../fonts/banksb20-webfont.woff') format('woff'),
+         url('../fonts/banksb20-webfont.ttf') format('truetype'),
+         url('../fonts/banksb20-webfont.svg#QuicksandLight') format('svg');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* fondo */
+body {
+	background: url("../img/bodypattern.png") repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+body .oacontext {
+    font-family: arimo-regular,Arial,Helvetica,sans-serif;
+    color: #333;
+    box-shadow: 4px 0 20px #33061c, 0 4px 20px #33061c;
+}
+
+.oacontext{
+    box-shadow: 0 0 3px #666;
+    background: url("../img/oacontextpattern.png") repeat scroll 0 0 rgba(0, 0, 0, 0);
+    max-width: 1024px;
+}
+
+.contenido .menu.menuFases {
+    bottom: -39px;
+    width: 100%;
+}
+
+.ventana.ventanaFC.creditos {
+	width: 90%;
+}
+
+.contenido .creditosENTIDAD {
+	width: 30%;
+}
+
+.contenido .creditosDGTIC {
+    width: 55%;
+}
+
+.contenido .fase.portada,
+.contenido .fase.historia,
+.contenido .fase.procariotico,
+.contenido .fase.divisionNucleo,
+.contenido .fase.mitosis,
+.contenido .fase.reproduccion {
+	min-height: 680px;
+}
+
+.contenido .fase.citocinesis {
+	min-height: 703px;
+}
+
+.contenido .fase.cromosoma {
+	min-height: 823px;
+}
+
+.contenido .fase.clonacion {
+	min-height: 751px;
+}
+
+.header {
+    padding: 0 25px 10px 4px;
+    color: #118e38;
+    z-index: 3;
+}
+
+.header.fixed {
+	position: fixed;
+    max-width: 1000px;	
+	width: 100%;
+}
+
+p {
+    font-size: 0.95em;
+}
+	
+.area_materia {
+    background-color: rgba(245, 232, 208, 0.6);
+    border-bottom: 2px solid #b9b9b9;
+    border-radius: 0 0 30px 30px;
+    box-shadow: 2px 2px 3px #999;
+    float: right;
+    height: 55px;
+}
+
+.header .materia::before {
+    background: url("../img/icono_materia.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    border: medium none;
+    border-radius: 0;
+}
+
+.oacontext .header .nombre_objeto::before {
+    border-bottom: medium none;
+}
+
+.oacontext .header .nombre_objeto {
+    float: right;
+    font-size: 1em;
+    letter-spacing: 0.03em;
+    line-height: 71px;
+    margin-right: 2px;
+    text-transform: none;
+    font-family: banksb20-webfont,arial,sans-serif;
+}
+
+/***
+ *  termina transiciones y estilo en el menu principal
+ *
+ */
+
+/****************************
+ * menú principal
+ *****************/
+.contenido .botones {
+    margin: 45px auto auto;
+    width: 93px;
+}
+
+.contenido .boton {
+    background-color: #9d2e52;
+    border-radius: 3px;
+    color: white;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    outline: medium none;
+    padding: 8px;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    box-shadow: 2px 2px 4px #65152a;
+}
+
+.btn_esquema {
+    background: url("../img/btn_esquema.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    display: inline-block;
+    height: 48px;
+    text-indent: -9999px;
+    width: 108px;
+    margin-left: 10px;
+    vertical-align: top;
+}
+
+.contenido .menu {
+    bottom: 79px;
+    transition: all 200ms linear 0s;
+    background-color: rgba(255, 255, 255, 0);
+    transform-origin: 0 50% 0;
+}
+
+.contenido .menu.oculto {
+    transform: scale(0, 1) translate3d(0px, 0px, 1px);
+    -ms-transform: scale(0, 1) translate3d(0px, 0px, 1px);
+    -webkit-transform: scale(0, 1) translate3d(0px, 0px, 1px);
+}
+
+.contenido .btn-icono {
+    border-radius: 0;
+    box-shadow: none;
+    height: 52px;
+    width: 52px;
+}
+
+.contenido .btn-icono[data-params="menuPrincipal;.oacontext"] {
+	background: url("../img/btn-menu.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    bottom: 0px;
+    top: auto;
+}
+
+.contenido .btn-icono.btn-inicio {
+    background: url("../img/btn-inicio.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+.contenido .btn-icono.btn-acerca {
+    background: url("../img/btn-acerca.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+.contenido .btn-icono.btn-creditos {
+    background: url("../img/btn-creditos.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+.contenido .btn-icono.btn-bibliografia {
+    background: url("../img/btn-biblio.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+/****************************
+ * comunes a todas las fases
+ *****************/
+.contenido .fases img {	/*centradas todas*/
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+}
+
+.transparencia {
+	position:absolute;
+	top:0px;
+	bottom: 0px;
+	left:0px;
+	right: 0px;
+	background-color:rgba(0, 0, 0, 0);
+	z-index:10;
+}
+
+.invisible {
+	display: none;
+}
+
+.hide {
+	visibility: hidden;
+}
+
+.subrayado {
+    text-decoration: line-through;
+}
+
+.texto_justificado {
+	text-align: justify;
+}
+
+.texto_der {
+    text-align: right;
+}
+
+.cursor {
+	cursor: pointer;
+}
+
+.titulo {
+    font-family: banksb20-webfont,arial,sans-serif;
+    font-size: 3em;
+    color: #9d2e52;
+    padding-left: 52px;
+}
+
+.fases .tit_tema:after {
+    background: url("../img/pleca_tit.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    content: "";
+    display: block;
+    height: 28px;
+    margin-left: -23px;
+    margin-top: 2px;
+    width: 134px;
+}
+
+.fases .tit_tema {
+    color: #9d2e52;
+    font-family: banksb20-webfont,arial,sans-serif;
+    font-size: 1.4em;
+    padding-left: 52px;
+}
+
+.fases .cuadro_texto {
+    background-color: #f5e8d0;
+    border: 2px solid #aa9a7d;
+    border-radius: 5px;
+    padding: 7px;
+    z-index: 1;
+}
+
+.fases .area_instrucciones {
+    background-color: #d2941b;
+    color: #fff;
+    margin-bottom: 10px;
+    padding: 9px;
+    width: 549px;
+}
+
+.fases .tooltip {
+    color: #9d2e52;
+    position: relative;
+    text-decoration: underline;
+}
+
+.fases .tooltip .vtnTooltip {
+    background: none repeat scroll 0 0 #d7c4a0;
+    border-top: 3px solid #9d2e52;
+    color: #362d1c;
+    font-size: 1em;
+    line-height: 1.3em;
+    max-height: 700px;
+    max-width: 500px;
+    padding: 10px;
+    position: absolute;
+    text-align: left;
+    top: 100%;
+    right: 0;
+    width: 380px;
+    z-index: 10;
+}
+
+.fases .tooltip .vtnTooltip .btn-close {
+    font-size: 1.2em;
+    height: 25px;
+    line-height: 25px;
+    right: -14px;
+    top: -3px;
+    width: 25px;
+}
+
+.fases .area_botones {
+    bottom: 0;
+    height: 86px;
+    margin-top: 15px;
+    position: relative;
+    width: 100%;
+}
+
+.fases .btn_back {
+	position: absolute;
+	background: url("../img/btn_volverhistoria.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    height: 48px;
+    left: 0;
+    right: 0;
+    text-indent: -9999px;
+    width: 171px;
+    margin: auto;
+}
+
+.fases .btn {
+    text-indent: -9999px;
+    margin-top: 20px;
+}
+
+.fases .btn_prev {
+	background: url("../img/btn_anterior.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    float: left;
+    height: 48px;
+    margin-left: 60px;
+    width: 43px;
+}
+
+.fases .btn_next {
+	background: url("../img/btn_siguiente.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    float: right;
+    height: 48px;
+    margin-right: 18px;
+    width: 43px;
+}
+
+.fases .caption {
+    font-size: 0.9em;
+    line-height: 1.1em;
+}
+
+/******************
+ * ventanas emergentes 
+**************/
+.ventana_introd {
+    background-color: #e4d2b3;
+    border-radius: 5px;
+    height: auto;
+    margin: auto;
+    padding: 44px;
+    width: 654px;
+    position: relative;
+    box-shadow: 3px 3px 6px #604b30;
+}
+
+.ventana_introd .tit_tema {
+    padding-left: 0;
+}
+
+.area_texto {
+    display: inline-block;
+    width: 376px;
+}
+
+.area_texto > p {
+    font-size: 0.95em;
+}
+
+.area_imagen {
+    display: inline-block;
+    position: relative;
+    vertical-align: bottom;
+}
+
+.contenido .vtnRealim .btn_Cerrar {
+    background-color: #c8b18b;
+    color: #6D6353;
+    right: -13px;
+    top: -12px;
+}
+
+.contenido .btn-close, .contenido .btn_Cerrar {
+    background-color: #9d2e52;
+    border-radius: 50%;
+    box-shadow: 2px 2px 2px gray;
+    color: #e4d2b3;
+    display: block;
+    font-size: 1.6em;
+    font-weight: bold;
+    height: 32px;
+    line-height: 32px;
+    position: absolute;
+    text-align: center;
+    text-transform: uppercase;
+    width: 32px;
+    top: 10px;
+    right: 10px;
+}
+
+.vtnRealim > p {
+    color: #e4d2b3;
+    margin: 0;
+    padding: 2px;
+}
+
+/**********************
+ * portada
+ ***********/
+.portada .area_texto {
+    float: left;
+    padding-left: 11%;
+    padding-top: 38px;
+    width: 47%;
+}
+
+.portada img {
+	float: right;
+}
+
+.portada .area_imagenes {
+    float: right;
+    position: relative;
+    top: 290px;
+}
+
+/**********************
+ * historia
+ ***********/
+.historia .scrollMask {
+    position: fixed;	
+	background: rgba(0, 0, 0, 0) url("../img/oacontextpattern.png") repeat scroll 0 0;
+    box-shadow: 0 0 3px #666;
+    max-width: 1024px;
+    width: 100%;
+    height: 165px;    
+    z-index: 5;
+}
+
+.historia .titHistoria {
+    position: fixed;
+	color: #d2941b;
+    font-family: banksb20-webfont;
+    font-size: 4em;
+    margin-left: 10px;
+    top: 61px;
+    z-index: 5;
+}
+
+.historia .area_instrucciones {
+    position: fixed;	
+	font-size: 1em;
+    margin-left: 285px;
+    margin-right: 10px;
+    max-width: 704px;
+    top: 65px;
+    min-width: 458px;    
+    width: auto;
+    z-index: 5;
+}
+
+.historia .periodos {
+    background-color: rgba(0, 0, 0, 0);
+    margin: 165px 0 0;
+    padding: 0;
+}
+
+.historia .content {
+	background-color: transparent;
+	padding: 0px;
+	-webkit-box-sizing: border-box; -moz-box-sizing: border-box; box-sizing: border-box;
+	overflow-x:hidden;
+	max-width: 1024px;	
+	width: 100%;
+}
+
+.historia .capitulo {
+	position: relative;
+}
+
+.historia .grafico {
+	position: relative;
+	background-attachment: scroll;
+	background-position: 0px 0px;
+	background-color: #000;
+	background-repeat: no-repeat;
+	width: 100%;
+	height: 152px;
+	overflow: hidden;
+	z-index: 2;
+}
+
+.historia .capitulo1 .grafico {
+	background-image: url("../img/franja1.jpg");
+}
+
+.historia .capitulo2 .grafico {
+	background-image: url("../img/franja2.jpg");
+}
+
+.historia .capitulo3 .grafico {
+	background-image: url("../img/franja3.jpg");
+}
+
+.historia .capitulo4 .grafico {
+	background-image: url("../img/franja4.jpg");
+}
+
+.historia .grafico.is_stuck,
+.historia .capitulo1 .grafico {
+	background-attachment: fixed;
+	background-position: left 166px;
+}
+
+.historia .capitulo .grafico.is_stuck:after {
+	position: absolute;
+    content: "";
+    display: block;
+}
+
+.onIpad .historia .grafico {
+	position: relative;
+	background-attachment: scroll;
+	background-position: 0px 0px;
+	background-color: #000;
+	background-repeat: no-repeat;
+	width: 100%;
+	height: 152px;
+	overflow: hidden;
+	z-index: 2;
+}
+
+.historia .imgIzq {
+	position: absolute;
+    width: 160px;
+    height: 326px;	
+	left: 0px;
+	top: 0px;
+	transition: all 1s linear;
+}
+
+.historia .capitulo1 .imgIzq {
+	background: url("../img/solo_bacteria.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+.historia .capitulo2 .imgIzq {
+	background: url("../img/solo_cromo.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+.historia .capitulo3 .imgIzq {
+	background: url("../img/solo_ovulo.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+.historia .capitulo4 .imgIzq {
+	background: url("../img/solo_celula.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+.historia .periodo {
+	bottom: 10px;
+    color: white;
+    font-family: banksb20-webfont,arial,sans-serif;
+    font-size: 4em;
+    position: absolute;
+    right: 10px;
+    text-shadow: 1px 1px 5px gray;
+    z-index: 3;
+}
+
+.historia .date-container {
+	display: inline-block;
+    font-weight: bold;
+    margin-left: 105px;
+    padding: 0 10px;
+    vertical-align: top;
+    width: 25%;
+}
+
+.historia .text-container {
+	color: #333;
+    display: inline-block;
+    float: right;
+    line-height: 1.5em;
+    margin-right: 40px;
+    width: 53%;
+}
+
+.historia .capitulo1 .date-container {
+    color: #118e38;
+}
+
+.historia .capitulo2 .date-container {
+    color: #1575DC;
+}
+
+.historia .capitulo3 .date-container {
+    color: #1cb3b5;
+}
+
+.historia .capitulo4 .date-container {
+    color: #79199A;
+}
+
+.historia .fechas1 .liga {
+	color:#118e38;
+	text-decoration: underline;
+}
+
+.historia .fechas2 .liga {
+	color:#1575dc;
+	text-decoration: underline;
+}
+
+.historia .fechas3 .liga {
+	color:#1CB3B5;
+	text-decoration: underline;
+}
+
+.historia .fechas4 .liga {
+	color:#79199a;
+	text-decoration: underline;
+}
+
+/*animaciones ligas*/
+.historia .word.zoomIn {
+	color:#9d2e52;
+	text-decoration: underline;
+	display: inline-block;
+	
+  	-webkit-animation-name: zoomIn;
+  	animation-name: zoomIn;
+  
+  	-webkit-animation-duration: .75s;
+  	animation-duration: .75s;
+  	-webkit-animation-fill-mode: both;
+  	animation-fill-mode: both;
+}
+
+@-webkit-keyframes zoomIn {
+  0% {
+    opacity: 0;
+    -webkit-transform: scale3d(2.5, 2.5, 2.5);
+    transform: scale3d(2.5, 2.5, 2.5);
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes zoomIn {
+  0% {
+    opacity: 0;
+    -webkit-transform: scale3d(2.5, 2.5, 2.5);
+    transform: scale3d(2.5, 2.5, 2.5);
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+/*animaciones historia*/
+.historia .content_anim {
+	position: absolute;
+	top: 0px;
+	right: 0px;
+	width: 80%;
+	height: 152px;
+	overflow: hidden;
+	z-index: 2;
+}
+
+.historia .bacteria {
+	position: absolute;
+	right: 10%;
+	bottom: 13px;
+    transform: translateX(213px);
+    -ms-transform: translateX(213px);
+    -webkit-transform: translateX(213px);
+    transition: all 1s ease 0s;
+}
+
+.historia .showItem .bacteria {
+    transform: translateX(10px);
+    -ms-transform: translateX(10px);
+    -webkit-transform: translateX(10px);
+    transition: all 1s ease 0s;
+}
+
+.historia .cromo {
+	position: absolute;
+    right: -6%;
+    transform: translateX(213px);
+    -ms-transform: translateX(213px);
+    -webkit-transform: translateX(213px);
+    transition: all 1s ease 0s;
+}
+
+.historia .showItem .cromo {
+   transform: translateX(-261px);
+   -ms-transform: translateX(-261px);
+   -webkit-transform: translateX(-261px);
+   transition: all 1s ease 0s;
+}
+
+.onIpad .historia .showItem .cromo {
+   transform: translateX(0px);
+   -ms-transform: translateX(0px);
+   -webkit-transform: translateX(0px);
+   transition: all 1s ease 0s;
+}
+
+.historia .espermat {
+	position: absolute;
+	background: url("../img/espermatozoide.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+	width: 65px;
+	height: 21px;
+	transform: translateX(532px);
+    -ms-transform: translateX(532px);
+    -webkit-transform: translateX(532px);
+    transition: all 1s ease 0s;
+}
+
+.historia .espermat1 {
+	left: 52%;
+	top: 52%;
+}
+
+.historia .espermat2 {
+	left: 68%;
+	top: 43%;
+}
+
+.historia .espermat3 {
+	left: 73%;
+	top: 50%;
+}
+
+.historia .espermat4 {
+	left: 60%;
+	top: 64%;
+}
+
+.historia .espermat5 {
+	left: 62%;
+	top: 50%;
+}
+
+.historia .showItem .espermat {
+	transform: translateX(-360px);
+    -ms-transform: translateX(-360px);
+    -webkit-transform: translateX(-360px);
+    transition: all 1s ease 0s;
+}
+
+.historia .celula1 {
+	position: absolute;
+    right: 3%;
+    top: 26%;
+	transform: translateX(300px);
+    -ms-transform: translateX(300px);
+    -webkit-transform: translateX(300px);
+    transition: all 1s ease 0s;
+}
+
+.historia .showItem .celula1 {
+	transform: translateX(0px);
+    -ms-transform: translateX(0px);
+    -webkit-transform: translateX(0px);
+    transition: all 1s ease 0s;
+}
+
+.historia .celula2 {
+	position: absolute;
+    right: 16%;
+    top: 3%;
+	transform: translateX(300px);
+    -ms-transform: translateX(300px);
+    -webkit-transform: translateX(300px);
+    transition: all 1s ease 0s;
+}
+
+.historia .showItem .celula2 {
+	transform: translateX(0px);
+    -ms-transform: translateX(0px);
+    -webkit-transform: translateX(0px);
+    transition: all 1s ease 0s;
+}
+
+/*texto actividad*/
+.historia .txt_Instruccion {
+	margin: auto;
+	padding: 60px 0 20px;
+    width: 344px;
+}
+
+.historia .txt_Instruccion a {
+    background-color: #9d2e52;
+    border-radius: 3px;
+    color: white;
+    display: block;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    outline: medium none;
+    padding: 8px;
+    text-align: center;
+    text-decoration: none;
+    text-transform: uppercase;
+    width: 328px;
+    box-shadow: 2px 2px 4px #65152a;
+}
+
+/**********************
+ * procariotico
+ ***********/
+.procariotico .tit_ejercicio {
+    margin-left: 7%;
+    line-height: 62px;
+}
+
+.procariotico .tit_ejercicio:before {
+	float: left;
+    background: url("../img/celula.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    content: "";
+    display: block;
+    width: 197px;
+    height: 62px;
+    margin-left: -23px;
+}
+
+.procariotico .areaDragable {
+	width: 88%;
+	margin: auto;
+}
+
+.procariotico .lista {
+	float: left;
+    margin-left: 4%;
+    margin-right: 2%;
+    margin-top: 0;
+    padding: 0;
+}
+
+.procariotico .listaTextos {
+	float: left;
+    list-style: outside none none;
+    margin-left: 2%;
+    margin-right: 2%;
+    margin-top: 0;
+    padding: 0;
+    text-align: justify;
+    width: 60%;
+}
+
+.procariotico .lista li {
+   	width: 200px;
+    height: 70px;
+    margin: 75px auto auto;
+	list-style-type:none;
+}
+
+.procariotico .lista li:first-child {
+	margin-top: 88px;
+}
+
+.procariotico .lista li:nth-child(2) {
+	margin-top: 90px;
+}
+
+.procariotico .lista li:nth-child(3) {
+	margin-top: 57px;
+}
+
+.procariotico .lista li:nth-child(4) {
+	margin-top: 20px;
+}
+
+.procariotico .lista li:last-child {
+	margin-top: 27px;
+}
+
+.procariotico .drag0 {
+	 background: url("../img/drag0.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+.procariotico .drag1 {
+	 background: url("../img/drag1.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+.procariotico .drag2 {
+	 background: url("../img/drag2.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+.procariotico .drag3 {
+	 background: url("../img/drag3.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+	 margin-top: 20px;
+}
+
+.procariotico .drag4 {
+	 background: url("../img/drag4.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+.procariotico .lista .cursor.correcto {
+	background-color: #118E38;	
+} 
+
+.procariotico .lista .cursor.incorrecto::before {
+    background: url("../img/fondo_drag.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    content: "";
+    display: block;
+    height: 84px;
+    left: 3px;
+    position: relative;
+    top: -11px;
+    width: 197px;
+}
+
+.procariotico .cuadro_texto {
+    font-size: 0.9em;
+}
+
+.procariotico .vtnRealim {
+    background: none repeat scroll 0 0 #6D6353;
+    border-radius: 3px;
+    bottom: 0;
+    color: #fff;
+    height: 65px;
+    left: 0;
+    margin: auto;
+    padding: 10px;
+    position: absolute;
+    right: 0;
+    text-align: center;
+    top: 0;
+    width: 410px;
+    z-index: 10;
+}
+
+/**********************
+ * cromosoma
+ ***********/
+.cromosoma .areaDragable {
+	width: 93%;
+	margin: auto;
+}
+
+.cromosoma .content_texto {
+	width: 74%;
+	margin: auto;
+}
+
+.cromosoma .texto1 {
+	display: inline-block;
+    width: 47%;
+}
+
+.cromosoma .texto1 > p {
+    text-align: justify;
+}
+
+.cromosoma .area_imagen {
+	margin-left: 36px;
+    width: 46%;
+    float: right;
+}
+
+.cromosoma .pantalla1 .area_imagen {
+    margin-bottom: 15px;
+    width: 43%;
+}
+
+.cromosoma .pantalla2 .area_imagen {
+    float: none;
+    width: 90%;
+    margin-top: 10px;
+}
+
+.cromosoma .esquema {
+	float: right;
+    height: 412px;
+    margin: 55px auto auto;
+    position: relative;
+    width: 420px;
+}
+
+.cromosoma .listaTextos {
+	float: left;
+    list-style: outside none none;
+    margin-bottom: 0;
+    margin-right: 17px;
+    margin-top: 0;
+    padding: 0;
+    text-align: justify;
+    width: 25%;
+}
+
+.cromosoma .droppable {
+	background-color: #f5e8d0;
+    border: 2px dashed #aa9a7d;
+    border-radius: 5px;
+    height: 40px;
+    position: absolute;
+    width: 107px;
+}
+
+.cromosoma .droppable.drop1.ui-droppable {
+    height: 50px;
+}
+
+.cromosoma .drop0 {
+	top: 148px;
+}
+
+.cromosoma .drop1 {
+	right: 150px;
+    top: 364px;
+}
+
+.cromosoma .drop2 {
+	right: 0;
+    top: -15px;
+}
+
+.cromosoma .drop3 {
+	top: 99px;
+	right: 0px;
+}
+
+.cromosoma .drop4 {
+	top: 190px;
+	right: 0px;	
+}
+
+.cromosoma .drop5 {
+	top: 263px;
+	right: 0px;
+}
+
+.cromosoma .draggable {
+	background-color: #9d2e52;
+    border-radius: 5px;
+    color: #f0debc;
+    margin-bottom: 0;
+    padding: 6px;
+    text-align: center;
+    width: 95px;
+    position: relative;
+}
+
+.cromosoma .cuadro_texto {
+	font-size: 0.9em;
+    margin-left: 18px;
+    margin-top: -9px;
+    text-align: left;
+}
+
+.cromosoma .vtnRealim {
+    background: none repeat scroll 0 0 #6D6353;
+    border-radius: 3px;
+    bottom: 0;
+    color: #fff;
+    height: 68px;
+    left: 0;
+    margin: auto;
+    padding: 10px;
+    position: absolute;
+    right: 0;
+    text-align: center;
+    top: 0;
+    width: 410px;
+}
+
+/**********************
+ * eucariotico
+ ***********/
+.eucariotico .content_texto {
+	width: 74%;
+	margin: auto;
+}
+
+.eucariotico .texto {
+    float: left;
+    margin-bottom: 10px;
+    width: 56%;
+}
+
+.eucariotico .area_imagen1 {
+    width: 44%;
+    float: right;
+}
+
+.eucariotico .area_imagen2 {
+	float: left;
+    width: 100%;
+}
+
+.contenido .eucariotico .area_imagen1 .imagen1 {
+    margin-left: 35px;
+}
+
+.contenido .eucariotico .area_imagen1 .imagen2 {
+    margin-right: -27px;
+    margin-top: -35px;
+}
+
+.contenido .eucariotico .area_imagen2 .imagen1 {
+    display: inline-block;
+    vertical-align: bottom;
+}
+
+.contenido .eucariotico .area_imagen2 .imagen2 {
+    display: inline-block;
+    margin-left: 8%;
+    margin-right: 8%;
+    vertical-align: top;
+}
+
+.contenido .eucariotico .area_imagen2 .imagen3 {
+    display: inline-block;
+    vertical-align: bottom;
+}
+
+/**********************
+ * interfaceCelular
+ ***********/
+.interfaceCelular .area_imagen {
+	float: left;
+    width: 65%;
+}
+
+.interfaceCelular .area_imagen span {
+    height: 100%;
+    position: absolute;
+    top: 0;
+    cursor: pointer;
+}
+
+.interfaceCelular .area_imagen .izq {
+	height: 61%;
+    left: 0;
+    top: 8%;
+    width: 24%;
+}
+
+.interfaceCelular .area_imagen .der {
+	height: 61%;
+	left: 53%;
+    top: 28%;
+    width: 24%;
+}
+
+.interfaceCelular .area_imagen .up {
+	height: 34%;
+    left: 29%;
+    top: 0;
+    width: 34%;
+}
+
+.interfaceCelular .area_imagen .down {
+	height: 34%;
+  	left: 17%;
+    top: 67%;
+    width: 34%;
+}
+
+.interfaceCelular .content_texto {
+    margin: auto;
+    width: 74%;
+}
+
+.interfaceCelular .content_texto > p {
+    font-size: 0.95em;
+    text-align: justify;
+}
+
+.interfaceCelular .content_texto .area_texto {
+	float: left;
+    width: 35%;
+}
+
+.interfaceCelular .content_texto .area_texto.invisible {
+    display: none;
+}
+
+.interfaceCelular .nombre_fase.fase_M {
+    background-color: #ee9f13;
+}
+
+.interfaceCelular .nombre_fase.fase_G2 {
+    background-color: #0D7075;
+}
+
+.interfaceCelular .nombre_fase.fase_S {
+    background-color: #186EB2;
+}
+
+.interfaceCelular .nombre_fase {
+    background-color: #1e44a5;
+    border-radius: 5px;
+    color: white;
+    margin-bottom: 0;
+    padding: 6px;
+    position: relative;
+    text-align: center;
+    width: 95px;
+}
+
+.interfaceCelular .cuadro_texto {
+    font-size: 0.9em;
+    margin-left: 18px;
+    margin-top: -9px;
+    text-align: left;
+}
+
+/**********************
+ * divisionNucleo
+ ***********/
+.divisionNucleo .content_texto {
+    margin: auto;
+    width: 74%;
+}
+
+.divisionNucleo .content_texto > p {
+    text-align: justify;
+}
+
+.divisionNucleo .area_imagen {
+    display: block;
+}
+
+/**********************
+ * mitosis
+ ***********/
+.mitosis .content_video {
+	position: absolute;
+    right: 9%;
+    top: 132px;
+    z-index: 1;
+}
+
+.mitosis .content_texto {
+	margin: 14px auto auto;
+    width: 87%;
+}
+
+.mitosis .content_texto ul {
+	background-color: transparent;
+    padding-left: 12px;
+}
+
+.mitosis .content_texto .area_texto > p {
+    font-family: arimo-regular;
+    font-size: 0.85em;
+    margin: 0;
+    padding: 10px;
+    text-align: justify;
+}
+
+.mitosis .content_texto .area_texto {
+    display: inline-block;
+    vertical-align: top;
+    width: 42%;
+}
+
+.mitosis .content_texto .paso {
+	color: white;
+    font-family: arimo-regular;
+    font-size: 0.8em;
+    font-style: italic;
+}
+
+.mitosis .content_texto .ui-tabs-nav {
+    border: medium none;
+}
+
+.mitosis .content_texto .tabs {
+    background-color: transparent;
+    border: medium none;
+}
+
+.mitosis .content_texto .ui-tabs .ui-tabs-nav li.ui-tabs-active {
+	padding-bottom: 0;
+}
+
+.mitosis .content_texto .ui-tabs .ui-tabs-nav li:nth-child(1).ui-tabs-active {
+    box-shadow: 2px -2px 3px #5f1f1f;
+}
+
+.mitosis .content_texto .ui-tabs .ui-tabs-nav li:nth-child(2).ui-tabs-active {
+    box-shadow: 2px -2px 3px #8c3b27;
+}
+
+.mitosis .content_texto .ui-tabs .ui-tabs-nav li:nth-child(3).ui-tabs-active {
+    box-shadow: 2px -2px 3px #88552f;
+}
+
+.mitosis .content_texto .ui-tabs .ui-tabs-nav li:nth-child(4).ui-tabs-active {
+    box-shadow: 2px -2px 3px #80581c;
+}
+
+.mitosis .content_texto .ui-tabs .ui-tabs-nav li:nth-child(5).ui-tabs-active {
+    box-shadow: 2px -2px 3px #8b7923;
+}
+
+.mitosis .content_texto .ui-tabs-panel {
+    border: 3px solid;
+    border-radius: 8px;
+    padding: 10px;
+    min-height: 300px;
+}
+
+.mitosis .content_texto .paso.ui-tabs-anchor {
+    padding: 0.4em 0.6em;
+}
+
+.mitosis .paso.profaseTemp {
+    background-color: #E80000;
+}
+
+.mitosis .paso.profase {
+    background-color: #fc4919;
+}
+
+.mitosis .paso.metafase {
+    background-color: #fc7919;
+}
+
+.mitosis .paso.anafase {
+    background-color: #fc9f19;
+}
+
+.mitosis .paso.telofase {
+    background-color: #e2bf0c;
+}
+
+.mitosis .content_texto .area_fase {
+    background-color: #f5e8d0;
+}
+
+.mitosis .content_texto .area_profaseTemp {
+    border-color: #E80000;
+    box-shadow: 2px -2px 3px #5f1f1f;
+}
+
+.mitosis .content_texto .area_profase {
+    border-color: #fc4919;
+    box-shadow: 2px -2px 3px #8c3b27;
+}
+
+.mitosis .content_texto .area_metafase {
+    border-color: #fc7919;
+    box-shadow: 2px -2px 3px #88552f;
+}
+
+.mitosis .content_texto .area_anafase {
+    border-color: #fc9f19;
+    box-shadow: 2px -2px 3px #80581c;
+}
+
+.mitosis .content_texto .area_telofase {
+    border-color: #e2bf0c;
+    box-shadow: 2px -2px 3px #8b7923;
+}
+
+.mitosis .owl {
+	float: left;
+	width: 41%;
+}
+
+.mitosis .vtnRealim {
+    background: none repeat scroll 0 0 #695C46;
+    border-radius: 3px;
+    color: #fff;
+    height: auto;
+    padding: 10px;
+    position: absolute;
+    right: 148px;
+    text-align: center;
+    top: 137px;
+    width: 325px;
+    z-index: 2;
+}
+
+.mitosis .item[data-preg="0"] {
+    border: 2px solid #fc4919;
+}
+
+.mitosis .item[data-preg="1"] {
+    border: 2px solid #fc7919;
+}
+
+.mitosis .item[data-preg="2"] {
+    border: 2px solid #fc9f19;
+}
+
+.mitosis .item[data-preg="3"] {
+    border: 2px solid #e2bf0c;
+}
+
+.mitosis .item {
+    background-color: #f5e8d0;
+    border: 2px solid #fc742d;
+    border-radius: 5px;
+    padding: 7px;
+    margin: 16px 0 10px 19px;
+    position: relative;
+}
+
+.mitosis .owl-item {
+	width: 505px;
+}
+
+.mitosis .tit_pregunta.profase {
+    background-color: #fc4919;
+}
+
+.mitosis .tit_pregunta.metafase {
+    background-color: #fc7919;
+}
+
+.mitosis .tit_pregunta.anafase {
+    background-color: #fc9f19;
+}
+
+.mitosis .tit_pregunta.telofase {
+    background-color: #e2bf0c;
+}
+
+.mitosis .tit_pregunta {
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    left: -27px;
+    letter-spacing: 0.05em;
+    padding: 6px;
+    position: relative;
+    text-align: center;
+    top: -39px;
+    width: 95px;
+}
+
+.mitosis .checkbox {
+    margin-top: -40px;
+}
+
+.mitosis .ventana_introd {
+    width: 396px;
+}
+
+.mitosis label {
+    margin-left: 30px;
+    font-size: 0.95em;
+    line-height: 1.1em;
+    position: relative;
+    display: block;
+}
+
+.mitosis [data-preg="0"] label::after {
+    background-color: #f9d0ba;
+    border: 2px solid #fc4919;
+}
+
+.mitosis [data-preg="1"] label::after {
+    background-color: #F9D5BA;
+    border: 2px solid #fc7919;
+}
+.mitosis [data-preg="2"] label::after {
+    background-color: #F9DEBA;
+    border: 2px solid #fc9f19;
+}
+.mitosis [data-preg="3"] label::after {
+    background-color: #F9E6BA;
+    border: 2px solid #e2bf0c;
+}
+
+.mitosis label::after {
+    background-color: #f9d0ba;
+    border-radius: 50%;
+    content: "";
+    display: block;
+    height: 22px;
+    left: -36px;
+    position: absolute;
+    top: -4px;
+    width: 22px;
+}
+
+.mitosis [data-preg="0"] input:checked + label::after {
+    background-color: #fc4919;
+}
+
+.mitosis [data-preg="1"] input:checked + label::after {
+    background-color: #fc7919;
+}
+
+.mitosis [data-preg="2"] input:checked + label::after {
+    background-color: #fc9f19;
+}
+
+.mitosis [data-preg="3"] input:checked + label::after {
+    background-color: #e2bf0c;
+}
+
+.mitosis input[type="checkbox"] {
+    display: none;
+}
+
+.mitosis .checkbox li {
+    list-style: outside none none;
+    padding: 5px;
+    position: relative;
+    margin-bottom: 5px;
+}
+
+.mitosis .checkbox > ul {
+    padding-left: 9px;
+}
+
+.mitosis .owl-theme .owl-controls .owl-page span {
+    background: none repeat scroll 0 0 #e69502;
+}
+
+.mitosis .owl-theme .owl-controls .owl-buttons div {
+    background: none repeat scroll 0 0 #e69502;
+}
+
+.mitosis .owl-theme .owl-controls .owl-page span {
+	opacity: .7;
+}
+
+.mitosis .owl-theme .owl-controls .owl-page.active span {
+	background: none repeat scroll 0 0 #C77405;
+}
+
+.mitosis .owl-theme .owl-controls .owl-buttons div { 
+	opacity: .7;
+}
+
+.mitosis .video-fase {
+    width: 92%;
+}
+
+/**********************
+ * cancer
+ ***********/
+.cancer .content_texto {
+    margin: auto;
+    width: 74%;
+}
+
+.cancer .texto1 {
+	display: inline-block;
+    width: 53%;
+}
+
+.cancer .area_imagen {
+	margin-left: 36px;
+	margin-bottom: 13px;
+    float: right;
+}
+
+.cancer ul li {
+	list-style-type: decimal;
+}
+
+.cancer .verMas > p {
+    margin: 0;
+    padding: 4px;
+}
+
+.cancer .verMas {
+	background-color: #e4d2b3;
+    border-radius: 5px;
+    box-shadow: 2px 2px 4px #402e17;
+    height: auto;
+    margin: auto;
+    padding: 44px;
+    position: relative;
+    width: 82%;
+}
+
+.cancer .btn_verMas {
+    background: url("../img/btn_verMas.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    display: block;
+    height: 44px;
+    text-indent: -9999px;
+    width: 78px;
+}
+
+/**********************
+ * meiosis
+ ***********/
+.meiosis .content_video {
+    z-index: 1;
+    position: absolute;
+    right: 9.2%;
+    top: 176px;
+}
+
+.meiosis .ventana_introd {
+    width: 396px;
+}
+
+/* tabs meiosis */
+.meiosis .content_texto ul {
+	background-color: transparent;
+    padding-left: 12px;
+}
+
+.meiosis .content_texto .paso {
+	color: white;
+    font-family: arimo-regular;
+    font-size: 0.8em;
+    font-style: italic;
+}
+
+.meiosis .content_texto .ui-tabs-nav {
+    border: medium none;
+}
+
+.meiosis .content_texto .tabs {
+    background-color: transparent;
+    border: medium none;
+}
+
+.meiosis .content_texto .ui-tabs-panel {
+    border: 3px solid;
+    border-radius: 8px;
+    padding: 10px;
+    min-height: 294px;
+}
+
+.meiosis .content_texto .paso.ui-tabs-anchor {
+    padding: 0.4em;
+}
+
+.meiosis .paso.profaseTemp {
+    background-color: #E80000;
+}
+
+.meiosis .paso.profase {
+    background-color: #fc4919;
+}
+
+.meiosis .paso.metafase {
+    background-color: #fc7919;
+}
+
+.meiosis .paso.anafase {
+    background-color: #fc9f19;
+}
+
+.meiosis .paso.telofase {
+    background-color: #e2bf0c;
+}
+
+.meiosis .content_texto .area_fase {
+    background-color: #f5e8d0;
+}
+
+.meiosis .content_texto .area_profaseTemp {
+    border-color: #E80000;
+    box-shadow: 2px -2px 3px #5F1F1F;
+}
+
+.meiosis .content_texto .area_profase {
+    border-color: #fc4919;
+    box-shadow: 2px -2px 3px #8C3B27;
+}
+
+.meiosis .content_texto .area_metafase {
+    border-color: #fc7919;
+    box-shadow: 2px -2px 3px #88552F;
+}
+
+.meiosis .content_texto .area_anafase {
+    border-color: #fc9f19;
+    box-shadow: 2px -2px 3px #80581c;
+}
+
+.meiosis .content_texto .area_telofase {
+    border-color: #e2bf0c;
+    box-shadow: 2px -2px 3px #8b7923;
+}
+
+.meiosis .content_texto .area_texto > p {
+    font-family: arimo-regular;
+    font-size: 0.85em;
+    margin: 0;
+    padding: 10px;
+    text-align: justify;
+}
+
+.meiosis .content_texto .area_texto {
+    display: inline-block;
+    vertical-align: top;
+    width: 42%;
+}
+
+.meiosis .content_texto {
+	width: 87%;
+	margin: auto;
+}
+
+.meiosis .content_texto .ui-tabs .ui-tabs-nav li.ui-tabs-active {
+	padding-bottom: 0;
+}
+
+.meiosis .content_texto .ui-tabs .ui-tabs-nav li:nth-child(1).ui-tabs-active {
+    box-shadow: 2px -2px 3px #5F1F1F;
+}
+
+.meiosis .content_texto .ui-tabs .ui-tabs-nav li:nth-child(2).ui-tabs-active {
+    box-shadow: 2px -2px 3px #8C3B27;
+}
+
+.meiosis .content_texto .ui-tabs .ui-tabs-nav li:nth-child(3).ui-tabs-active {
+    box-shadow: 2px -2px 3px #88552F;
+}
+
+.meiosis .content_texto .ui-tabs .ui-tabs-nav li:nth-child(4).ui-tabs-active {
+    box-shadow: 2px -2px 3px #80581C;
+}
+
+.meiosis .content_texto .ui-tabs .ui-tabs-nav li:nth-child(5).ui-tabs-active {
+    box-shadow: 2px -2px 3px #8B7923;
+}
+
+.meiosis .content_texto .descrip_meiosis {
+	margin-left: 19px;
+    margin-top: 20px;
+    width: 408px;
+    position: relative;
+}
+
+.meiosis .tableEjercicio {
+	margin-left: auto;
+    margin-right: auto;
+    width: 90%;
+}
+
+.meiosis .fila {
+	position: relative;
+	margin-top: 20px;
+}
+
+/*.meiosis .titRenglon,*/
+.meiosis .imagen,
+.meiosis .move,
+.meiosis .move .cuadro_texto,
+.meiosis .area_botUp_Down {
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.tableEjercicio .imagen > img {
+    margin-left: 10px;
+    margin-top: 0;
+    border-radius: 5px;
+}
+
+.titRenglon.profase {
+    background-color: #fc4919;
+    box-shadow: 2px -2px 3px #cd5739;
+}
+
+.titRenglon.metafase {
+    background-color: #fc7919;
+    box-shadow: 2px -2px 3px #bf7741;
+}
+
+.titRenglon.anafase {
+    background-color: #fc9f19;
+    box-shadow: 2px -2px 3px #c8892b;
+}
+
+.titRenglon.telofase {
+    background-color: #e2bf0c;
+    box-shadow: 2px -2px 3px #baa12c;
+}
+
+.meiosis .titRenglon {
+	border-radius: 5px;
+    color: white;
+    font-family: arimo-regular;
+    font-size: 0.9em;
+    font-weight: bold;
+    font-style: italic;
+    min-width: 72px;
+    padding: 0.4em 0.6em;
+    width: 82px;
+    text-shadow: 1px 1px 2px gray;
+    position: relative;
+    margin-bottom: -10px;
+}
+
+.meiosis .imagen {
+	margin-left: 1%;
+    margin-top: -14px;
+    width: 30%;
+}
+
+.meiosis .move {
+	margin-left: 5%;
+    width: 56%;
+}
+
+.meiosis .move .cuadro_texto.incorrecto {
+	background-color: rgba(244, 76, 50, 0.31);
+    box-shadow: 2px 2px 8px #d73030 inset, -2px -2px 8px #d73030 inset;
+}
+
+.meiosis .area_botUp_Down {
+	width: 2%;
+}
+
+.meiosis .area_botUp_Down .btn_arriba {
+    background: url("../img/btn_arriba.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    display: block;
+    height: 35px;
+    text-indent: -9999px;
+    width: 35px;
+}
+
+.meiosis .area_botUp_Down .btn_abajo {
+    background: url("../img/btn_abajo.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    display: block;
+    height: 35px;
+    text-indent: -9999px;
+    width: 35px;
+}
+
+.meiosis .vtnRealim {
+    background: none repeat scroll 0 0 #6D6353;
+    border-radius: 3px;
+    color: #fff;
+    height: 200px;
+    padding: 10px;
+    position: absolute;
+    right: 5%;
+    top: 0;
+    width: 410px;
+}
+
+.meiosis .tipEspecial {
+	color: #9d2e52;
+    text-decoration: underline;	
+}
+
+.meiosis .area_profase .ventana_introd {
+    width: 567px;
+    z-index: 1;
+}
+
+.meiosis .area_profase .ventana_introd .area_texto {
+    display: block;
+    width: 100%;
+}
+
+.meiosis .area_profase .ventana_introd .area_imagen {
+    display: block;
+}
+
+/*transiciones*/
+.meiosis .move .cuadro_texto.moveDown {
+    transform: translateY(135px);
+    -ms-transform: translateY(135px);
+    -webkit-transform: translateY(135px);
+    transition: all 0.5s ease 0s;
+}
+
+.meiosis .move .cuadro_texto.moveUp {
+    transform: translateY(-135px);
+    -ms-transform: translateY(-135px);
+    -webkit-transform: translateY(-135px);
+    transition: all 0.5s ease 0s;
+}
+
+/**********************
+ * citocinesis
+ ***********/
+.citocinesis .ventana_introd {
+    width: 396px;
+}
+
+.citocinesis .content_texto {
+    margin: auto;
+    width: 85%;
+}
+
+.citocinesis .texto1 {
+	display: inline-block;
+    width: 53%;
+}
+
+.citocinesis .area_imagen {
+	margin-left: 33px;
+    width: 41%;
+}
+
+.citocinesis .imagen_izq {
+    float: left;
+    width: 31%;
+}
+
+.citocinesis .citocinesis_tipo {
+    margin-bottom: 30px;
+}
+
+.citocinesis .nombre_tipo {
+    color: #9d2e52;
+    font-size: 1.1em;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/**********************
+ * clonacion
+ ***********/
+.clonacion .content_texto {
+    margin: auto;
+    width: 74%;
+}
+
+.clonacion .texto1 {
+	display: inline-block;
+    width: 53%;
+}
+
+.clonacion .area_imagen {
+	margin-left: 33px;
+    float: right;
+}
+
+/**********************
+ * regulacion
+ ***********/
+.regulacion .area_imagen {
+	float: left;
+    height: 484px;
+    margin-right: 3%;
+    position: relative;
+    width: 457px;
+}
+
+.regulacion .area_imagen img {
+	display: inline-block;
+}
+
+.regulacion .area_imagen span {
+    position: absolute;
+}
+
+.regulacion .area_imagen .uno {
+	left: 0;
+    top: 4%;
+}
+
+.regulacion .area_imagen .dos {
+	left: 29%;
+    top: 0;
+}
+
+.regulacion .area_imagen .tres {
+    bottom: 2%;
+    right: -4%;
+}
+
+.regulacion .area_imagen .cuatro {
+	bottom: 0;
+    left: 15%;
+}
+
+.regulacion .area_imagen .cinco {
+	bottom: 27%;
+    left: 31%;
+}
+
+.regulacion .area_imagen .botVerde {
+	background: url("../img/control_verde.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    cursor: pointer;
+    height: 65px;
+    position: absolute;
+    width: 67px;
+}
+
+.regulacion .area_imagen .botVerde.activo {
+	background: url("../img/control_rojo.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+}
+
+.regulacion .area_imagen .botVerde1 {
+	left: 40%;
+    top: 30%;	
+}
+
+.regulacion .area_imagen .botVerde2 {
+	left: 34%;
+    top: 34%;
+}
+
+.regulacion .area_imagen .botVerde3 {
+	left: 29%;
+    top: 46%;
+}
+
+.regulacion .area_imagen .botVerde4 {
+	bottom: 22%;
+    right: 55%;
+}
+
+.regulacion .content_texto {
+    margin: auto;
+    width: 74%;
+}
+
+.regulacion .content_texto .area_texto {
+	float: left;
+    width: 34%;
+}
+
+.regulacion .content_texto .area_texto.invisible {
+    display: none;
+}
+
+.regulacion .nombre_fase {
+    background-color: #639e2f;
+    border-radius: 5px;
+    color: #f0debc;
+    margin-bottom: 0;
+    padding: 6px;
+    position: relative;
+    text-align: center;
+    width: 195px;
+}
+
+.regulacion .cuadro_texto {
+    font-size: 0.9em;
+    margin-left: 18px;
+    margin-top: -9px;
+    text-align: left;
+}
+
+/**********************
+ * meiosis y reproduccion
+ ***********/
+.reproduccion .content_texto {
+	width: 85%;
+	margin: auto;
+}
+
+.reproduccion .area_gameto .nombre_gameto {
+    background-color: #9d2e52;
+    border-radius: 5px;
+    color: #f0debc;
+    font-size: 1.1em;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    margin-bottom: 0;
+    padding: 6px;
+    position: relative;
+    text-align: center;
+    width: 180px;
+}
+
+.reproduccion .area_gameto .cuadro_texto {
+    font-size: 1em;
+    margin-left: 18px;
+    margin-top: -9px;
+    text-align: left;
+}
+
+.reproduccion .area_gameto.gameto1 {
+    margin-right: 3%;
+}
+
+.reproduccion .area_gameto {
+    display: inline-block;
+    vertical-align: top;
+    width: 48%;
+}
+
+.reproduccion .caracteristica:nth-last-of-type(1) {
+	border-bottom:none;
+	padding-bottom: 0px;
+}
+
+.reproduccion .caracteristica {
+    border-bottom: 2px dashed #aa9a7d;
+    padding-bottom: 14px;
+    text-align: center;
+}
+
+.reproduccion .ventana_introd {
+    width: 396px;
+}
+
+/**********************
+ * envejecimiento
+ ***********/
+.envejecimiento .content_texto {
+	width: 74%;
+	margin: auto;
+}
+
+.envejecimiento .texto1 {
+    display: inline-block;
+    width: 66%;
+}
+
+.envejecimiento .area_imagen {
+    margin-left: 33px;
+    margin-bottom: 13px;
+    float: right;
+}
+
+.envejecimiento .verMas {
+	background-color: #e4d2b3;
+    border-radius: 5px;
+    box-shadow: 2px 2px 4px #402e17;
+    height: auto;
+    margin: auto;
+    top: 0px;
+    bottom: 0px;
+    left: 0px;
+    right: 0px;
+    padding: 44px;
+    position: relative;
+    width: 82%;
+}
+
+.envejecimiento .btn_verMas {
+    background: url("../img/btn_verMas.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    display: block;
+    height: 44px;
+    text-indent: -9999px;
+    width: 78px;
+}
+
+.envejecimiento .verMas > p {
+    margin: 0;
+    padding: 4px;
+}
+
+/**********************
+ * diversidad
+ ***********/
+.diversidad .content_texto {
+	width: 74%;
+	margin: auto;
+}
+
+.diversidad .texto {
+    float: left;
+    width: 56%;
+}
+
+.diversidad .area_imagen1 {
+    float: right;
+    width: 44%;
+}
+
+.diversidad .area_imagen2 {
+    float: left;
+    width: 100%;
+}
+
+.contenido .diversidad .area_imagen1 .imagen1 {
+    margin-left: 24px;
+}
+
+.contenido .diversidad .area_imagen1 .imagen2 {
+    margin-right: -47px;
+    margin-top: -55px;
+}
+
+.contenido .diversidad .area_imagen1 .imagen3 {
+    margin-left: 35px;
+    margin-top: -54px;
+}
+
+.contenido .diversidad .area_imagen1 .imagen4 {
+    margin-right: -27px;
+    margin-top: -62px;
+}
+
+.contenido .diversidad .area_imagen1 .imagen5 {
+    margin-left: 35px;
+    margin-top: -94px;
+}
+
+/**********************
+ * ejercicioFinal
+ ***********/
+.contenido .fase.ejercicioFinal.extendido {
+	min-height: 1955px;
+}
+
+.ejercicioFinal .tableEjercicio {
+	margin-left: auto;
+    margin-right: auto;
+    width: 90%;
+}
+
+.ejercicioFinal .celdaDer.encabezado {
+    float: right;
+}
+
+.ejercicioFinal .filaDiv .celdaIzq.encabezado,
+.ejercicioFinal .filaDiv .celdaDer.encabezado {
+	background-color: #9d2e52;
+	text-align: center;
+    border-radius: 5px;
+    color: #f0debc;
+    font-weight: bold;
+    letter-spacing: 0.05em;
+    margin-bottom: 0;
+    padding: 6px;
+    position: relative;
+    text-align: center;
+    width: 211px;
+}
+
+.ejercicioFinal .fila {
+	margin-top: 20px;
+}
+
+.ejercicioFinal .celdaIzq,
+.ejercicioFinal .celdaDer,
+.ejercicioFinal .celdaMedio {
+	position: relative;
+	width: 32%;
+	display: inline-block;
+	vertical-align: middle;
+}
+
+.ejercicioFinal .celdaMedio {
+	width: 34%;
+}
+
+.ejercicioFinal .celdaMedio .realim {
+	background: none repeat scroll 0 0 #695C46;
+    border-radius: 3px;
+    color: #fff;
+    height: auto;
+    margin: auto;
+    padding: 10px;
+    position: absolute;
+    text-align: center;
+    width: 304px;	
+    z-index: 1;
+}
+
+.ejercicioFinal .celdaMedio .realim > p {
+    color: #e4d2b3;
+    margin: 0;
+    padding: 2px;
+}
+
+.ejercicioFinal .btn_izq {
+	background: url("../img/btn_anterior.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+    height: 48px;
+    left: -25px;
+    position: absolute;
+    top: 0;
+    transform: scale(0.7);
+    -ms-transform: scale(0.7);
+    -webkit-transform: scale(0.7);
+    width: 43px;
+}
+
+.ejercicioFinal .btn_der {
+	background: url("../img/btn_siguiente.png") no-repeat scroll 0 0 rgba(0, 0, 0, 0);
+	position: absolute;
+	width: 43px;
+	height: 48px;
+	transform: scale(0.7);
+    -ms-transform: scale(0.7);
+    -webkit-transform: scale(0.7);
+	right: -22px;
+	top: 0px;
+}
+
+.ejercicioFinal .cuadro_texto {
+	position: relative;
+	display: block;
+	width: 82%;
+	margin: auto;
+	left: 100%;
+}
+
+.ejercicioFinal .cuadro_texto.moveIzq {
+	left: -105%;
+}
+
+.ejercicioFinal .cuadro_texto.moveDer {
+	left: 104%;
+}
+
+.ejercicioFinal .cuadro_texto.noVisible {
+	opacity: 0;
+	left: 0%;
+}
+
+.ejercicioFinal .cuadro_texto.noVisible.aparece {
+	opacity: 1;
+	transition: all 1s ease 0s;
+}
+
+.ejercicioFinal .cuadro_texto.moveDer.botonIzq {
+    left: 0%;
+    transition: all 0.5s ease 0s;
+}
+
+.ejercicioFinal .cuadro_texto.moveDer.botonDer {
+    left: 209%;
+    transition: all 0.5s ease 0s;
+}
+
+.ejercicioFinal .cuadro_texto.moveIzq.botonIzq {
+    left: -209%;
+    transition: all 0.5s ease 0s;
+}
+
+.ejercicioFinal .cuadro_texto.moveIzq.botonDer {
+    left: 0%;
+    transition: all 0.5s ease 0s;
+}
+
+.ejercicioFinal .cuadro_texto.moveDer.botonDer.regresa,
+.ejercicioFinal .cuadro_texto.moveIzq.botonIzq.regresa {
+    left: 0%;
+    transition: all 0.5s ease 0s;
+}
+
+.ejercicioFinal > div .lineas {
+	border-top: dashed 1px #9d2e52;
+}
+
+.ejercicioFinal .realimFinal {
+	background-color: #e4d2b3;
+    border-radius: 5px;
+    height: auto;
+    margin: 15px auto;
+    padding: 44px;
+    position: relative;
+    width: 654px;
+    box-shadow: 2px 2px 4px #402e17;
+}
+
+.ejercicioFinal .realimFinal table {
+    background-color: #f5e8d0;
+    border: 1px solid #aa9a7d;
+    border-radius: 5px;
+    color: #666666;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 29px;
+    text-align: left;
+    width: 90%;
+}
+
+.tableEjercicio .area_instrucciones {
+    display: inline-block;
+}
+
+.ejercicioFinal .realimFinal th {
+    background-color: #9d2e52;
+    border-radius: 5px;
+    color: #f0debc;
+    font-size: 1em;
+    font-weight: normal;
+    letter-spacing: 0.05em;
+    padding: 8px;
+}
+
+.ejercicioFinal .realimFinal tr.ultimo td {
+    border-bottom: none;
+}
+
+.ejercicioFinal .realimFinal td {
+    border-bottom: 1px dashed #aa9a7d;
+    color: #333333;
+    padding: 8px;
+}
+
+.ejercicioFinal .realimFinal td:first-child,
+.ejercicioFinal .realimFinal td:nth-child(2) {
+    border-right: 1px dashed #aa9a7d;
+}
+
+.ejercicioFinal .btn_Cerrar {
+	background-color: #c8b18b;
+    color: #695C46;
+    right: -13px;
+    top: -12px;
+}
+
+.ejercicioFinal .ventana_introd {
+	position: absolute;
+    width: 600px;
+    top: 193px;
+    left: 0%;
+    right: 0%;
+    z-index: 1;
+    box-shadow: 3px 3px 6px #604b30;
+    background-color: #e1d7c4;
+}
+
+/* 
+ * ==========================
+ * === Responsive 
+ * ==========================
+ */
+
+@media screen and (max-width: 1010px) {
+	.cromosoma .listaTextos {
+	    width: 48%;
+	}
+	
+	.mitosis .content_video {
+	    left: 9%;
+	}
+	.mitosis .content_texto .area_texto {
+	    margin-top: 293px;
+	}
+	
+	.mitosis .content_texto .area_texto {
+	    width: 100%;
+	}
+	
+	.mitosis .owl {
+	    margin-top: 307px;
+	    width: 100%;
+	}
+	
+	.meiosis .content_video {
+	    left: 9%;
+	}
+	
+	.meiosis .content_texto .area_texto {
+	    margin-top: 286px;
+	    width: 100%;
+	}
+	
+	.meiosis .area_profase .ventana_introd .area_texto {
+	    margin-top: 0px;
+	}
+}
+
+@media screen and (max-width: 1000px) {
+    .portada .area_imagenes {
+    	transition: all 0.5s linear;
+    	top: 340px;
+	}
+}
+
+@media screen and (max-width: 1000px) {
+	.regulacion .area_imagen {
+	    display: block;
+	    float: none;
+	    left: 0;
+	    margin: auto;
+	    right: 0;
+	}
+	
+	.regulacion .content_texto .area_texto {
+	    float: none;
+	    margin: auto;
+	    width: 76%;
+	}
+}
+
+@media screen and (max-width: 980px) {
+    .portada .area_imagenes {
+    	transition: all 0.5s linear;
+    	top: 380px;
+	}
+}
+
+@media screen and (max-width: 960px) {
+	.cromosoma .listaTextos {
+	    width: 45%;
+	}
+	
+	.portada .area_texto {
+    	padding-left: 10%;
+    }
+    
+    .portada .area_imagenes {
+    	margin-right: -10px;
+	    top: 400px;
+	    transition: all 0.5s linear 0s;
+	}
+}
+
+@media screen and (max-width: 935px) {
+	.historia .area_instrucciones {
+    	font-size: 0.95em;
+	}
+}
+
+@media screen and (max-width: 910px) {
+    .portada .area_imagenes {
+    	margin-right: -20px;
+    	transition: all 0.5s linear;
+    	top: 420px;
+	}
+}
+
+@media screen and (max-width: 892px) {
+	.procariotico .lista li:nth-child(1) {
+    	margin-top: 109px;
+	}
+}
+
+@media screen and (max-width: 890px) {
+	.cromosoma .esquema {
+		float: none;
+		margin-bottom: 20px;
+	}
+	
+    .portada .area_imagenes {
+    	margin-right: -40px;
+	    top: 440px;
+	    transition: all 0.5s linear 0s;
+	}	
+
+	.interfaceCelular .area_imagen {
+	    float: none;
+	    width: 100%;
+	}
+	
+	.interfaceCelular .content_texto .area_texto {
+	    float: none;
+	    margin: auto;
+	    width: 76%;
+	}
+	
+	.citocinesis .texto1 {
+    	display: block;
+	    width: 90%;
+    }
+    
+    .citocinesis .area_imagen {
+    	display: block;
+	    margin: auto;
+	    width: 56%;
+    }
+    
+    .citocinesis .imagen_izq {
+	    width: 23%;
+	}
+	
+	.contenido .diversidad .area_imagen1 .imagen2 {
+	    margin-right: -72px;
+    	margin-top: -40px;
+    	transition: all 0.5s linear 0s;
+	}
+	
+	.contenido .diversidad .area_imagen1 .imagen3 {
+	    margin-top: -39px;
+	    transition: all 0.5s linear 0s;
+	}
+	
+	.contenido .diversidad .area_imagen1 .imagen4 {
+	    margin-right: -53px;
+	    margin-top: -55px;
+	    transition: all 0.5s linear 0s;
+	}
+	
+	.contenido .diversidad .area_imagen1 .imagen5 {
+	    margin-top: -59px;
+	    transition: all 0.5s linear 0s;
+	}
+}
+
+@media screen and (max-width: 870px) {
+	.contenido .eucariotico .area_imagen2 .imagen2 {
+	    display: inline-block;
+	    margin-left: 6%;
+	    margin-right: 6%;
+	    vertical-align: top;
+	}
+}
+
+@media screen and (max-width: 860px) {
+	.procariotico .lista li:nth-child(2) {
+	    margin-top: 106px;
+	}
+}
+
+@media screen and (max-width: 827px) {
+	.procariotico .lista li:nth-child(4) {
+	    margin-top: 31px;
+	}
+}
+
+@media screen and (max-width: 810px) {
+    .portada .area_imagenes {
+    	margin-right: -52px;
+	    top: 442px;
+	    transition: all 0.5s linear 0s;
+	}
+	
+	.contenido .eucariotico .area_imagen2 .imagen2 {
+	    display: inline-block;
+	    margin-left: 4%;
+	    margin-right: 4%;
+	    vertical-align: top;
+	}
+	
+	.contenido .diversidad .area_imagen1 .imagen2 {
+	    margin-right: -72px;
+    	margin-top: -33px;
+    	transition: all 0.5s linear 0s;
+	}
+	
+	.contenido .diversidad .area_imagen1 .imagen3 {
+	    margin-top: -24px;
+	    transition: all 0.5s linear 0s;
+	}
+	
+	.contenido .diversidad .area_imagen1 .imagen4 {
+	    margin-right: -56px;
+	    margin-top: -45px;
+	    transition: all 0.5s linear 0s;
+	}
+	
+	.contenido .diversidad .area_imagen1 .imagen5 {
+	    margin-top: -24px;
+	    transition: all 0.5s linear 0s;
+	}
+}
+
+@media screen and (max-width: 804px) {
+	.procariotico .lista li:nth-child(3) {
+	    margin-top: 66px;
+	}
+	
+	.procariotico .lista li:nth-child(4) {
+	    margin-top: 41px;
+	}
+	
+	.procariotico .lista li:last-child {
+	    margin-top: 33px;
+	}
+}
+
+/* estilos aplican width < 768px (iPad, Android portrait)*/
+@media screen and (max-width: 768px) {
+	.header .nombre_objeto {
+		font-size: 20px; /* pixel fallback */
+		font-size: 1.25rem;
+	}
+	
+	.contenido .fase.portada,
+	.contenido .fase.historia,
+	.contenido .fase.procariotico,
+	.contenido .fase.cromosoma,
+	.contenido .fase.eucariotico,
+	.contenido .fase.interfaceCelular,
+	.contenido .fase.divisionNucleo,
+	.contenido .fase.mitosis,
+	.contenido .fase.cancer,
+	.contenido .fase.meiosis,
+	.contenido .fase.citocinesis,
+	.contenido .fase.clonacion,
+	.contenido .fase.regulacion,
+	.contenido .fase.reproduccion,
+	.contenido .fase.envejecimiento,
+	.contenido .fase.diversidad,
+	.contenido .fase.ejercicioFinal {
+		min-height: 1024px;
+	}
+}
+
